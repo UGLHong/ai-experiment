@@ -1,0 +1,12 @@
+log_level: INFO
+
+storage:
+  storage_path: /qdrant/storage
+  on_disk_payload: true
+  optimizers:
+    indexing_threshold: 20000
+    memmap_threshold: 50000
+
+service:
+  grpc_port: 6334
+  max_request_size_mb: 64

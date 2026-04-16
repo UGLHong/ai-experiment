@@ -1,0 +1,9 @@
+[project]
+name = "lattice-genkb-ingestion"
+version = "1.0.0"
+description = "PDF-to-Markdown ingestion service for Lattice-GenKB"
+requires-python = ">=3.10,<3.14"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
